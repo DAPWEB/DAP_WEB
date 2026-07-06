@@ -355,9 +355,10 @@ h3 {
   place-items: center;
   margin-bottom: 22px;
   border-radius: 18px;
-  background: linear-gradient(135deg, rgba(23, 183, 255, 0.35), rgba(34, 230, 168, 0.2));
+  background: linear-gradient(135deg, var(--blue), var(--cyan), var(--green));
   color: #fff;
   font-weight: 900;
+  box-shadow: 0 0 26px rgba(0, 184, 200, 0.34);
 }
 
 .service-card p,
